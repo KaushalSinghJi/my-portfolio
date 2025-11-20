@@ -10,7 +10,7 @@ const fontSans = Inter({
 export const metadata: Metadata = {
   title: "Kaushal Kumar | Portfolio",
   description:
-    "Personal portfolio of Kaushal Kumar – aspiring educator, full-stack builder, and founder of GrihFix.",
+    "Kaushal Kumar – Computer Science Engineer, former InvenioLSI Senior Consultant (UMG integrations) and founder of GrihFix.",
 };
 
 export default function RootLayout({
@@ -20,7 +20,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={fontSans.className}>{children}</body>
+      <body
+        className={`${fontSans.className} bg-[#020617] text-slate-100 antialiased leading-relaxed`}
+      >
+        {children}
+      </body>
     </html>
   );
 }

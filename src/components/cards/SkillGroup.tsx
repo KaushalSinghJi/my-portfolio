@@ -4,7 +4,7 @@ type SkillGroupProps = {
 };
 
 const cardBase =
-  "card-surface h-full p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-500/40";
+  "card-surface h-full rounded-2xl border border-slate-800/70 p-6 shadow-[0_20px_45px_-30px_rgba(59,130,246,0.6)] transition duration-300 hover:-translate-y-1 hover:border-blue-500/60 hover:shadow-[0_25px_55px_-30px_rgba(59,130,246,0.8)]";
 
 const SkillGroup = ({ title, items }: SkillGroupProps) => (
   <article className={cardBase}>

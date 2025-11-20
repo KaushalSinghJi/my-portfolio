@@ -4,6 +4,7 @@
 :root {
   --background: #020617; /* slate-950-ish */
   --foreground: #e5e7eb; /* slate-200 */
+  --accent: #3b82f6;
 }
 
 /* Tailwind v4 theme inline config (kept simple) */
@@ -28,6 +29,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
   scroll-behavior: smooth;
+  line-height: 1.65;
 }
 
 /* No @apply, no Tailwind utilities inside CSS here. 

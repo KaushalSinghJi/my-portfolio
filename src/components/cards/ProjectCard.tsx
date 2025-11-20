@@ -9,7 +9,7 @@ type ProjectCardProps = {
 };
 
 const cardBase =
-  "card-surface flex h-full flex-col gap-4 p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-500/40";
+  "card-surface flex h-full flex-col gap-5 rounded-2xl border border-slate-800/70 p-6 shadow-[0_22px_50px_-30px_rgba(59,130,246,0.6)] transition duration-300 hover:-translate-y-1 hover:border-blue-500/60 hover:shadow-[0_30px_60px_-30px_rgba(59,130,246,0.8)]";
 
 const ProjectCard = ({
   title,
@@ -30,7 +30,7 @@ const ProjectCard = ({
         {tech.map((stack) => (
           <span
             key={stack}
-            className="rounded-full border border-slate-700/70 px-3 py-1 text-xs text-slate-200"
+            className="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1 text-xs font-medium text-blue-100"
           >
             {stack}
           </span>

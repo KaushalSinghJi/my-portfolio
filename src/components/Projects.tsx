@@ -11,7 +11,7 @@ const Projects = () => (
       Selected work spanning enterprise integrations, full-stack builds, and
       local product ideas.
     </p>
-    <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+    <div className="mt-8 grid grid-cols-1 gap-7 md:grid-cols-2">
       <ProjectCard
         title="Digital Banking Web Application"
         tag="Academic Project"

@@ -38,6 +38,14 @@ const Contact = () => (
       Open to software engineering, integration, backend, and automation roles
       or collaborations—let&apos;s talk if something fits.
     </p>
+    <div className="mt-4 flex flex-wrap gap-3">
+      <a
+        href="mailto:krkaushal4599@gmail.com"
+        className="inline-flex items-center justify-center rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-500/30 transition hover:scale-[1.02] hover:bg-blue-600"
+      >
+        Let&apos;s Connect
+      </a>
+    </div>
 
     <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-[1.4fr,1fr]">
       <form className="card-surface space-y-5 p-6">

@@ -8,25 +8,22 @@ const About = () => (
   >
     <SectionHeading title="About" />
     <div className="mt-6 grid grid-cols-1 gap-8 md:grid-cols-[2fr,1.2fr]">
-      <div className="space-y-4 text-base leading-relaxed text-slate-300">
+      <div className="space-y-5 text-base leading-relaxed text-slate-300">
         <p>
-          Computer Science Engineer with integration experience at InvenioLSI,
-          moving from Trainee/Intern to Senior Consultant EI for Universal Music
-          Group (UMG).
+          Computer Science Engineer with an integration-heavy background at
+          InvenioLSI, progressing from Trainee/Intern to Senior Consultant EI in
+          the Universal Music Group (UMG) enterprise service team.
         </p>
         <p>
-          Supported 400+ MuleSoft and AWS-powered interfaces, fixed file-based
-          workflow issues, restarted production applications, and troubleshot
-          IDOC/WebService flows to keep data movement steady.
+          Supported 400+ MuleSoft and AWS interfaces, resolved file-based and
+          IDOC/WebService issues, restarted production apps, and kept queues and
+          data movement healthy across business-critical workflows.
         </p>
         <p>
-          Handled AWS SQS, EventBridge, Lambda, ActiveMQ, SAP Logon, SFTP tools
-          like WinSCP, Linux servers, and Jenkins deployments using MuleSoft MMC.
-        </p>
-        <p>
-          Outside enterprise ops, build compact full-stack projects and
-          automation tools, including the home-services startup
-          <span className="font-semibold text-blue-300"> GrihFix</span>.
+          Daily toolkit: AWS SQS, EventBridge, Lambda, ActiveMQ, SAP Logon,
+          WinSCP, Linux servers, and Jenkins deployments through MuleSoft MMC —
+          plus compact full-stack projects and automation tools such as the
+          home-services startup <span className="font-semibold text-blue-300">GrihFix</span>.
         </p>
       </div>
       <div className="space-y-4 text-sm text-slate-300">

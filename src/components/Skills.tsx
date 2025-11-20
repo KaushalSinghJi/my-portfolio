@@ -10,7 +10,7 @@ const Skills = () => (
     <p className="mt-3 text-sm text-slate-400">
       Tools and platforms I rely on for development, integrations, and support.
     </p>
-    <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-3">
+    <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
       <SkillGroup
         title="Development"
         items={[
