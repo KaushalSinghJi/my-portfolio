@@ -38,11 +38,10 @@ const ProjectCard = ({
       </div>
     </header>
     <p className="text-sm leading-relaxed text-slate-300">{description}</p>
-    <ul className="space-y-2 text-sm text-slate-400">
+    <ul className="list-disc space-y-2 pl-5 text-sm text-slate-400">
       {bullets.map((point) => (
-        <li key={point} className="flex gap-2">
-          <span className="text-blue-400">•</span>
-          <span>{point}</span>
+        <li key={point} className="leading-relaxed">
+          {point}
         </li>
       ))}
     </ul>

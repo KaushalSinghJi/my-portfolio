@@ -15,9 +15,10 @@ const About = () => (
           the Universal Music Group (UMG) enterprise service team.
         </p>
         <p>
-          Supported 400+ MuleSoft and AWS interfaces, resolved file-based and
-          IDOC/WebService issues, restarted production apps, and kept queues and
-          data movement healthy across business-critical workflows.
+          Oversaw a large portfolio of MuleSoft and AWS interfaces, resolved
+          file-based and IDOC/WebService issues, restarted production apps, and
+          kept queues and data movement healthy across business-critical
+          workflows.
         </p>
         <p>
           Daily toolkit: AWS SQS, EventBridge, Lambda, ActiveMQ, SAP Logon,

@@ -59,7 +59,7 @@ const Hero = () => (
       <div className="rounded-[28px] border border-slate-800/80 bg-slate-900/50 p-5 shadow-[0px_35px_65px_-25px_rgba(59,130,246,0.6)] backdrop-blur-xl">
         <Image
           src="/profile.jpg"
-          alt="Kaushal Kumar"
+          alt="Portrait of Kaushal Kumar"
           width={340}
           height={400}
           priority

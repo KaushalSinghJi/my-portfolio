@@ -8,9 +8,9 @@ const fontSans = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Kaushal Kumar | Portfolio",
+  title: "Kaushal Kumar | Backend & Integration Engineer",
   description:
-    "Kaushal Kumar – Computer Science Engineer, former InvenioLSI Senior Consultant (UMG integrations) and founder of GrihFix.",
+    "Computer Science Engineer and former Senior Consultant at InvenioLSI (UMG) specialising in MuleSoft, AWS and SAP-based integrations, backend workflows, and practical tools like GrihFix.",
 };
 
 export default function RootLayout({

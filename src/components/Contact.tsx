@@ -38,6 +38,9 @@ const Contact = () => (
       Open to software engineering, integration, backend, and automation roles
       or collaborations—let&apos;s talk if something fits.
     </p>
+    <p className="mt-2 text-xs uppercase tracking-[0.25em] text-slate-500">
+      Preferred contact: <span className="text-blue-200">krkaushal4599@gmail.com</span>
+    </p>
     <div className="mt-4 flex flex-wrap gap-3">
       <a
         href="mailto:krkaushal4599@gmail.com"
@@ -80,7 +83,9 @@ const Contact = () => (
         </div>
         <button
           type="button"
-          className="w-full rounded-xl bg-blue-500 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/30 transition hover:scale-[1.02] hover:bg-blue-600"
+          disabled
+          aria-disabled="true"
+          className="w-full cursor-not-allowed rounded-xl bg-blue-500/50 py-3 text-sm font-semibold text-white/80 opacity-80 shadow-lg shadow-blue-500/20"
         >
           Send (coming soon)
         </button>
